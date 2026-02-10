@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<style>
+
+.pageBorder {
+	border:3px solid blue;
+	padding:20px;
+	margin:30px;
+	width:1200px;
+}
+
+.divide {
+	display:flex;
+	align-items:flex-start;
+	gap:70x;
+}
+
+h1{
+    text-align:center;  
+	font-size:70px;              
+    margin-bottom:25px;
+    letter-spacing:2px;
+	color:red;
+}
+
+.categoryBorder {
+    border:2px solid white;     
+    padding:10px;
+    margin:10px;
+	border-radius:20px;
+	width:1000px;
+	max-width:1000px;
+}
+
+.category {
+    color:red; 
+	font-family: 'Lucida Handwriting', serif;
+	text-align:center;
+	font-size:40px;
+    margin:20px;
+}
+
+.item {
+    margin:10px;
+}
+
+.prices{
+	font-size:20px;
+	font-family:"Comic Sans MS";
+	font-style:italic;
+	margin:10px;
+	margin-right:100px;
+}
+
+.name {
+    font-family:"Georgia", "Times New Roman", serif;
+    font-size:30px;
+    font-weight:bold;
+	margin-bottom:0px;
+	margin-right:100px;
+}
+
+.ingredients {
+    font-family:Calibri, sans-serif;
+	font-size:20px;
+    font-style:italic;
+	margin-top:0px;
+	margin-bottom:20px;
+    margin-left:20px;
+	margin-right:100px;
+}
+
+.picBorder{
+	width:1000px;
+	max-width:1000px;
+}
+
+p{
+	color:white;
+}
+
+figure{
+	width:500px;
+}
+
+figcaption{
+	font-family:"Comic Sans MS" serif;
+	font-size:15px;
+	font-style:italic;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color:black;
+	background-image:url("https://blogger.googleusercontent.com/img/a/AVvXsEhtCStZUjtQZUMG0Y6PgM4HIwwRz2kEE-VM6vjUjVa6rkxMk51OaM4f-QNNOTGsjNZmIAKUKw4yxn96ssDLiTeCYmOnd84MGpFs6O-iqiDLu-F5xYB2AoJfTmArTh5FQzwFjfusxcL0nmLhAy9-o4SvEGByoK56pqFSL0UeVgq3jy_xxTg5DLrXBTMFe2A");   
+	background-size:contain;       
+	background-repeat:no-repeat;
+	background-position:center;
+	background-attachment:fixed;     
+
+	font-family: Arial, sans-serif;
+}
+
+</style>
+</head>
+</html>
